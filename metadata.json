@@ -1,0 +1,6 @@
+{
+  "name": "Eco-Recycle Tycoon",
+  "description": "2D Idle Tycoon simulation game. Collect trash, automate recycling stations, hire managers, process materials, and build an eco empire.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
